@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 5
 title: 'Flux Based SCADA System in Factory'
 subtitle: 'FJU Graduation Project'
 image: './images/fju-graduation-project.png'

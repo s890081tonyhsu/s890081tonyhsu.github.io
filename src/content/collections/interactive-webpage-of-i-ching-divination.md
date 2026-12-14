@@ -1,5 +1,5 @@
 ---
-order: 7
+order: 8
 title: 'Interactive Webpage of I Ching Divination'
 subtitle: 'FJU I Ching Final Homework'
 image: './images/interactive-webpage-of-i-ching-divination.png'

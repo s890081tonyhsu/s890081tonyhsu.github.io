@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 6
 title: 'Pocket Judge'
 subtitle: 'FJU Database Project'
 image: './images/fju-database-project.png'

@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 7
 title: 'Book Navigation in Library'
 subtitle: 'FJU Web Design Final Project'
 image: './images/fju-book-navigation-in-library.jpg'
